@@ -22,3 +22,37 @@ Now, let’s test if everything works as intended.
 
 Important: when choosing a place on your device for this repository (`Create the project as a subdirectory of`), select a location that is NOT part of a Dropbox folder (or other cloud-storage option). Saving the repository in a Dropbox folder will create sync problems that are better avoided. Dropbox and GitHub are useful, but for different purposes.
  
+9. Add a txt file in the folder that contains the local copy of the repository. 
+Use this file to introduce yourself - the name of the file should be your GitHub username and the content is up to you.
+
+In the example below, the local copy of the repository is saved on `Desktop` and the `txt` file is `anamartinovici.txt`:
+![](https://github.com/anamartinovici/githubfun/blob/main/images/step5.png)
+
+10. In `RStudio`, go to the `Git` pane and click `Commit` 
+
+Note that you should see the text file that you created in the previous step, not the “anamartinovici.txt” file.
+
+![](https://github.com/anamartinovici/githubfun/blob/main/images/step6.png)
+
+You will now see this on screen:
+
+![](https://github.com/anamartinovici/githubfun/blob/main/images/step7.png)
+
+11. Check the `Staged` box next to the `txt` file
+
+12. Write a commit message
+
+13. Click `Commit`
+
+14. Click `Close`
+
+![](https://github.com/anamartinovici/githubfun/blob/main/images/step8.png)
+
+15. Click `Push`
+![](https://github.com/anamartinovici/githubfun/blob/main/images/step9.png)
+
+16. Go to `githubfun` and refresh the webpage. If everything worked correctly, your file is now visible here.
+
+![](https://github.com/anamartinovici/githubfun/blob/main/images/step10.png)
+
+17. Close the issue you've opened for the `githubfun`
