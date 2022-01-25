@@ -2,16 +2,13 @@ Welcome to the GitHubFun wiki!
 
 Before a GitHubFun workshop, you need to:
 
-1. Sign up for a GitHub account
+## 1. [Sign up for a GitHub account](https://github.com/anamartinovici/githubfun/wiki/Step-1:-Sign-up-for-a-GitHub-account)
 
-1. Install R and RStudio on your device
+## 2. [Install R and RStudio on your device](https://github.com/anamartinovici/githubfun/wiki/Step-2:-Install-R-and-RStudio-on-your-device)
 
-1. Install Git on your device
+## 3. [Install Git on your device](https://github.com/anamartinovici/githubfun/wiki/Step-3:-Install-Git-on-your-device)
 
-1. Test if everything is set up correctly by contributing to an existing repository
-
-Check the corresponding sections for instructions for each of these items.
-
+## 4. [Test if everything is set up correctly by contributing to an existing repository](https://github.com/anamartinovici/githubfun/wiki/Step-4:-Test-if-everything-is-set-up-correctly-by-contributing-to-an-existing-repository)
 
 
 ***
