@@ -14,7 +14,11 @@ Before a GitHubFun workshop, you need to:
 ***
 
 
-**Important note:** Instructions include links to sections of “Happy Git and GitHub for the useR” by Jennifer Bryan (https://happygitwithr.com/)
+**Important notes:** 
+
+1. You should complete these steps one week before the workshop. If all goes well (i.e., no errors) you need about one hour to go through all of them. If you do get errors then you need more time - I can help you fix those errors, but you need to factor in the extra time (e.g., 1-2 days depending on how busy I am).
+
+2. Instructions include links to sections of “Happy Git and GitHub for the useR” by Jennifer Bryan (https://happygitwithr.com/)
 
 “Happy Git and GitHub for the useR” is a very useful resource, licensed under a Creative Commons Attribution-NonCommercial 4.0 International License (https://creativecommons.org/licenses/by-nc/4.0/) 
  
