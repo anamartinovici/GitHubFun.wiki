@@ -50,7 +50,7 @@ You will now see this on screen:
 
 ### 10. Check the `Staged` box next to the `txt` file
 
-### 11. Write a commit message
+### 11. Write a message in the `commit message` box. This message should explain why you are adding this file (i.e., a variation of "test if I can commit").
 
 ### 12. Click `Commit` -> `Close`
 
