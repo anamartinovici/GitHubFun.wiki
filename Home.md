@@ -2,7 +2,7 @@ Welcome to the GitHubFun wiki!
 
 Before a GitHubFun workshop, you need to:
 
-## 1. [Sign up for a GitHub account](https://github.com/anamartinovici/githubfun/wiki/Step-1:-Sign-up-for-a-GitHub-account)
+## 1. [Sign up for a GitHub account and open your first issue](https://github.com/anamartinovici/githubfun/wiki/Step-1:-Sign-up-for-a-GitHub-account-and-open-your-first-issue)
 
 ## 2. [Install R and RStudio on your device](https://github.com/anamartinovici/githubfun/wiki/Step-2:-Install-R-and-RStudio-on-your-device)
 
