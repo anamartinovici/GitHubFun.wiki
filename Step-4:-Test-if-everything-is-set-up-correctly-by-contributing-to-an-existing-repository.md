@@ -59,6 +59,8 @@ You will now see this on screen:
 ### 13. Click `Push`
 ![](https://github.com/anamartinovici/githubfun/blob/main/images/step9.png)
 
+You will probably be prompted to enter your GitHub username and password. Note that the password you need to enter is not your GitHub password! The password is instead an access token. To set up a classic access token you can follow these steps: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens#creating-a-personal-access-token-classic Make sure you give this token at least `repo` scope. 
+
 ### 14. Go to https://github.com/anamartinovici/githubfun and refresh the webpage. If everything worked correctly, your file is now visible here.
 
 ![](https://github.com/anamartinovici/githubfun/blob/main/images/step10.png)
